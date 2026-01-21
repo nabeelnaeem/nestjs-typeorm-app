@@ -5,6 +5,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { typeOrmConfig } from './config/typeorm.config';
 import { UsersModule } from './modules/users/users.module';
+import { ProductsModule } from './modules/products/products.module';
 
 @Module({
   imports: [
@@ -22,6 +23,8 @@ import { UsersModule } from './modules/users/users.module';
     }),
 
     UsersModule,
+
+    ProductsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
