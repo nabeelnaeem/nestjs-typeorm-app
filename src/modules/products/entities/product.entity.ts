@@ -15,6 +15,9 @@ export class Product {
   @Column({ type: 'varchar', length: 200 })
   name: string;
 
+  @Column({ type: 'varchar', length: 200 })
+  alias: string;
+
   @Column({ type: 'text', nullable: true })
   description: string;
 
