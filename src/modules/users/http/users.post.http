@@ -1,0 +1,27 @@
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "email": "jane.doe@example.com",
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "password": "password123"
+}
+
+
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "firstName": "John",
+  "lastName": "Doe",
+  "password": "password123"
+}
+
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com"
+}

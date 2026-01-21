@@ -1,0 +1,2 @@
+GET http://localhost:3000/users
+GET http://localhost:3000/users/04018c14-5ad3-4e19-b1d1-ef9f037e87b3
